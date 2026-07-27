@@ -144,7 +144,7 @@
 
   /* SERVICES */
   #services { background:var(--bg); }
-  .svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(295px,1fr)); gap:1.4rem; }
+  .svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr)); gap:1.4rem; }
   .svc-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:2rem; position:relative; overflow:hidden; transition:transform var(--tr),border-color var(--tr),box-shadow var(--tr); cursor:none; }
   .svc-card::before { content:''; position:absolute; inset:0; opacity:0; background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(168,149,106,.06),transparent 65%); transition:opacity .4s; }
   .svc-card:hover { transform:translateY(-5px); border-color:rgba(168,149,106,.3); box-shadow:0 18px 50px rgba(0,0,0,.5); }
@@ -164,7 +164,7 @@
 
   /* WORK / CASE STUDIES */
   #work { background:var(--bg2); }
-  .work-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.6rem; }
+  .work-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:1.6rem; }
   .work-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; transition:transform var(--tr),box-shadow var(--tr),border-color var(--tr); cursor:none; }
   .work-card:hover { transform:translateY(-6px); box-shadow:0 22px 55px rgba(0,0,0,.55); border-color:rgba(168,149,106,.28); }
   .work-img-wrap { overflow:hidden; position:relative; }
@@ -189,7 +189,7 @@
 
   /* TESTI */
   #testi { background:var(--bg); }
-  .testi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:1.8rem; max-width:1180px; margin:0 auto; }
+  .testi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr)); gap:1.8rem; max-width:1180px; margin:0 auto; }
   .testi-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:2rem 1.9rem 1.9rem; position:relative; transition:transform var(--tr),border-color var(--tr),box-shadow var(--tr); overflow:hidden; }
   .testi-card::after { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg,var(--accent),transparent); opacity:0; transition:opacity var(--tr); }
   .testi-card:hover { transform:translateY(-5px); border-color:rgba(168,149,106,.28); box-shadow:0 20px 45px rgba(0,0,0,.4); }
@@ -204,7 +204,7 @@
 
   /* PROCESS */
   #process { background:var(--bg2); }
-  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.4rem; counter-reset:step; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr)); gap:1.4rem; counter-reset:step; }
   .step { counter-increment:step; background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.8rem; position:relative; overflow:hidden; transition:transform var(--tr),border-color var(--tr); }
   .step:hover { transform:translateY(-4px); border-color:rgba(168,149,106,.25); }
   .step::before { content:counter(step,'0'counter(step)); font-family:var(--font-head); font-size:5rem; font-weight:800; color:rgba(168,149,106,.05); position:absolute; top:-10px; right:10px; line-height:1; }
@@ -214,7 +214,7 @@
 
   /* WHY */
   #why { background:var(--bg); }
-  .why-grid8 { display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:1.2rem; }
+  .why-grid8 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr)); gap:1.2rem; }
   .why-item { display:flex; gap:1.1rem; align-items:flex-start; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.2rem 1.4rem; transition:border-color var(--tr),transform var(--tr); cursor:none; }
   .why-item:hover { border-color:rgba(168,149,106,.28); transform:translateX(4px); }
   .why-ico { font-size:1.3rem; flex-shrink:0; padding-top:.1rem; }
@@ -223,7 +223,7 @@
 
   /* STACK */
   #stack { background:var(--bg2); }
-  .tech-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.4rem; }
+  .tech-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr)); gap:1.4rem; }
   .tc { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.7rem; transition:border-color var(--tr); }
   .tc:hover { border-color:rgba(168,149,106,.22); }
   .tc-t { font-family:var(--font-head); font-size:.82rem; font-weight:700; color:var(--accent); margin-bottom:1.1rem; text-transform:uppercase; letter-spacing:.07em; }
@@ -234,7 +234,7 @@
   /* PRICING */
   #pricing { background:var(--bg); }
   .price-scope-note { font-size:.82rem; color:var(--gray); max-width:640px; line-height:1.65; margin:-1.8rem 0 2.4rem; padding-left:1rem; border-left:2px solid rgba(168,149,106,.25); }
-  .price-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:1.4rem; }
+  .price-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr)); gap:1.4rem; }
   .price-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:2rem 2rem 2.4rem; position:relative; transition:transform var(--tr),box-shadow var(--tr); cursor:none; }
   .price-card.pop { border-color:rgba(168,149,106,.45); box-shadow:0 0 38px rgba(168,149,106,.1); }
   .price-card:hover { transform:translateY(-6px); box-shadow:0 22px 55px rgba(0,0,0,.5); }
@@ -314,6 +314,12 @@
     nav{padding:14px 5vw;} .nav-links{display:none;}
     .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(14,15,17,.97);padding:2rem 5vw;border-bottom:1px solid var(--border);gap:1.5rem;}
     .hamburger{display:flex;} section{padding:68px 5vw;} .hero{padding:100px 5vw 68px;} .hero-stats{gap:2rem;} .contact-card{padding:2.2rem 1.4rem;} .c-wa{min-width:unset;width:100%;} .c-email{width:auto;}
+  }
+
+  /* Mobile/touch: the custom cursor has no pointer to follow on touchscreens, so hide it and restore normal tap behavior */
+  @media (hover:none), (pointer:coarse) {
+    #cd,#cr { display:none; }
+    body, a, button, .svc-card, .work-card, .price-card, .testi-card, .step, .why-item, .faq-q, .cs-btn, .cs-view-btn, .ps-card { cursor:auto; }
   }
 </style>
 </head>
