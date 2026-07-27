@@ -108,10 +108,10 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
 
   .mq-wrap { overflow:hidden; padding:16px 0; background:rgba(168,149,106,.04); border-top:1px solid rgba(168,149,106,.1); border-bottom:1px solid rgba(168,149,106,.1); }
-  .mq-track { display:flex; white-space:nowrap; animation:mq 24s linear infinite; }
-  .mq-track span { font-family:var(--font-mono); font-size:.78rem; color:var(--gray); padding:0 2.5rem; border-right:1px solid rgba(168,149,106,.12); }
+  .mq-track { display:flex; flex-wrap:wrap; justify-content:center; }
+  .mq-track span { font-family:var(--font-mono); font-size:.78rem; color:var(--gray); padding:.4rem 2.5rem; border-right:1px solid rgba(168,149,106,.12); }
+  .mq-track span:last-child { border-right:none; }
   .mq-track span em { color:var(--accent); font-style:normal; }
-  @keyframes mq{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 
   .cta-strip { padding:2.6rem 6vw; display:flex; align-items:center; justify-content:center; gap:1.6rem; flex-wrap:wrap; text-align:center; background:rgba(168,149,106,.035); border-top:1px solid rgba(168,149,106,.1); border-bottom:1px solid rgba(168,149,106,.1); }
   .cta-strip p { font-family:var(--font-head); font-size:.95rem; font-weight:600; color:var(--white); }
@@ -363,7 +363,6 @@
 </section>
 
 <div class="mq-wrap"><div class="mq-track">
-  <span>🖥️ <em>Business Websites</em></span><span>🛒 <em>E-Commerce Stores</em></span><span>🎯 <em>Landing Pages</em></span><span>⚡ <em>Fast Load Speed</em></span><span>📱 <em>Mobile-First Design</em></span><span>🔍 <em>SEO-Ready</em></span><span>🧩 <em>Web Applications</em></span><span>🚀 <em>Fast Delivery</em></span>
   <span>🖥️ <em>Business Websites</em></span><span>🛒 <em>E-Commerce Stores</em></span><span>🎯 <em>Landing Pages</em></span><span>⚡ <em>Fast Load Speed</em></span><span>📱 <em>Mobile-First Design</em></span><span>🔍 <em>SEO-Ready</em></span><span>🧩 <em>Web Applications</em></span><span>🚀 <em>Fast Delivery</em></span>
 </div></div>
 
